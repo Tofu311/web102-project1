@@ -9,6 +9,8 @@ import cavendish from "../assets/cavendish.png"
 import photograph from "../assets/photograph.png"
 import luckyCat from "../assets/luckyCat.png"
 import baseballCard from "../assets/baseballCard.png"
+import raisedFist from "../assets/raisedFist.png"
+import hangingChad from "../assets/hangingChad.png"
 
 const CardGrid = () => {
   return(
@@ -23,6 +25,8 @@ const CardGrid = () => {
       <Card title="Photograph" rarity="Common" img={photograph} link="https://balatrogame.fandom.com/wiki/Photograph"/>
       <Card title="Lucky Cat" rarity="Uncommon" img={luckyCat} link="https://balatrogame.fandom.com/wiki/Lucky_Cat"/>
       <Card title="Baseball Card" rarity="Rare" img={baseballCard} link="https://balatrogame.fandom.com/wiki/Baseball_Card"/>
+      <Card title="Raised Fist" rarity="Common" img={raisedFist} link="https://balatrogame.fandom.com/wiki/Raised_Fist"/>
+      <Card title="Hanging Chad" rarity="Common" img={hangingChad} link="https://balatrogame.fandom.com/wiki/Hanging_Chad"/>
     </div>
   )
 }

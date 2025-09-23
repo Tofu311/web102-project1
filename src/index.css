@@ -81,7 +81,7 @@ button:focus-visible {
 
 .card {
     color: #000;
-    background-color: #fff;
+    background-color: #fff3f3;
     padding-bottom: 20px;
     box-shadow: 0 15px 25px #817c7c33;
     font-size: medium;
@@ -97,3 +97,17 @@ button:focus-visible {
   width: 300px;
   object-fit: contain;
 }
+
+.rarity {
+  display: block;
+  padding: 0.35rem 0.6rem;
+  border-radius: 8px;
+  font-weight: 600;
+  margin: 0.5rem 0;
+  color: #fff;
+}
+
+.rarity-common { background: #0093ff; }
+.rarity-uncommon { background: #35bd86; }
+.rarity-rare { background: #ff4c40; }
+.rarity-legendary { background: #ab5bb5; }
